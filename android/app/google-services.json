@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "46347604350",
+    "project_id": "xyyrexee",
+    "storage_bucket": "xyyrexee.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:46347604350:android:017003fa51ccfdc5f5232f",
+        "android_client_info": {
+          "package_name": "com.example.tugas8"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyArWIBwTvzbRQ180CZfkzaTgYyzkEii_Ho"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
